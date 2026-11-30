@@ -84,7 +84,7 @@
       <div><small>notify</small><b>One doorbell</b></div>
     </div>
     <div class="intro-grid"><div><h3>Publish first. Then ring.</h3><p>The switch writes frames into the resident’s ring and rings its doorbell. A notification tells the resident to look; the ring holds the actual work. Between two apps on one node the switch moves frames from ring to ring, which is why app-to-app traffic on a Mac mini M4 reaches 6,380 MB/s.</p></div>
-    <div><h3>Always an interrupt. Never a poll.</h3><p>Every network device and every disk feeds this path through its own interrupt line: MSI-X on the Pi 5, MSI-X through the GICv3 ITS for the Altra’s NIC and every NVMe, wired lines for the Pi 4, the Radxa Zero 3E, the Orion O6N’s Realtek, the LicheeRV and the Mac mini M4’s NIC and storage, virtio on QEMU. A line that does not arrive is an error with its reason on the console: the device does not start. Polling no longer exists.</p></div></div>
+    <div><h3>Always an interrupt. Never a poll.</h3><p>Every network device and every disk feeds this path through its own interrupt line: MSI-X on the Pi 5, MSI-X through the GICv3 ITS for the Altra’s NIC and every NVMe, wired lines for the Pi 4, the Radxa Zero 3E, the Orion O6N’s Realtek, the LicheeRV and the Mac mini’s NIC and storage (M4 and M6), virtio on QEMU. A line that does not arrive is an error with its reason on the console: the device does not start. Polling no longer exists.</p></div></div>
     <p class="deep-link"><a href="/hopos/docs/#boards">Follow the boards and their interrupts →</a> · <a href="/hopos/docs/#storage-sync">Read the storage barrier contract →</a></p>
   </div></section>
   <section id="size"><div class="wrap">
@@ -140,7 +140,7 @@
       <div>
         <p class="section-kicker">Where it runs</p>
         <h2>From a tiny board to a many-core server.</h2>
-        <p class="section-lede">Apps are built once per architecture, not once per board. The kernel binary picks exactly one board, which supplies boot and device wiring. On UEFI machines its own EFI stub takes over from the firmware, and on the Mac mini M4 it boots from iBoot — no GRUB in between.</p>
+        <p class="section-lede">Apps are built once per architecture, not once per board. The kernel binary picks exactly one board, which supplies boot and device wiring. On UEFI machines its own EFI stub takes over from the firmware, and on the Mac mini (M4 and M6) it boots from iBoot — no GRUB in between.</p>
       </div>
       <div class="machine-list">
         <span><b>Raspberry Pi 5</b><small>arm64 · GUI</small></span>
@@ -148,6 +148,7 @@
         <span><b>Radxa Zero 3E</b><small>arm64 · GUI</small></span>
         <span><b>Radxa Orion O6N</b><small>arm64 · NVMe · hardware codec · GUI</small></span>
         <span><b>Mac mini M4</b><small>arm64 · NVMe</small></span>
+        <span><b>Mac mini M6</b><small>arm64 · NVMe</small></span>
         <span><b>Ampere Altra</b><small>arm64 · NVMe · GUI</small></span>
         <span><b>LicheeRV Nano</b><small>riscv64</small></span>
         <span><b>UEFI arm64</b><small>arm64 · GUI</small></span>
@@ -201,6 +202,7 @@
           <div><b>Ampere Altra</b><a href="https://github.com/hop-os/HopOS/releases/latest/download/hopos-altra-headfull.img.gz">GUI</a><a href="https://github.com/hop-os/HopOS/releases/latest/download/hopos-altra-headless.img.gz">Headless</a></div>
           <div><b>LicheeRV Nano</b><span>—</span><a href="https://github.com/hop-os/HopOS/releases/latest/download/hopos-licheerv-headless.img.gz">Headless</a></div>
           <div><b>Mac mini M4</b><span>—</span><a href="https://github.com/hop-os/HopOS/releases/latest/download/hopos-apple-headless.img.gz">Headless</a></div>
+          <div><b>Mac mini M6</b><span>—</span><a href="https://github.com/hop-os/HopOS/releases/latest/download/hopos-apple-m6-headless.img.gz">Headless</a></div>
         </div>
       </details>
 

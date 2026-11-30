@@ -59,7 +59,7 @@ niet in een bron terugvindt, gaat eruit of wordt zwakker.
   de commits en `docs/boards-*.md` zijn nieuwer).
 - Interrupts, borden, wat op ijzer gezien is: `docs/boards.md` (UEFI: O6N,
   Altra), `docs/boards-pi.md`, `docs/boards-radxa.md`,
-  `docs/boards-riscv.md`, `docs/boards-apple.md` (M4). Zoek op
+  `docs/boards-riscv.md`, `docs/boards-apple.md` (M4 en M6). Zoek op
   *op ijzer*, *NOG NIET*, *ONGETOETST*.
 - De flip: `docs/flip.md`. Go-apps: `docs/go-apps.md`.
 - Metingen: `docs/measurements.md`, kolom *Hoogste v3* met stempel en
@@ -99,7 +99,7 @@ Imager-functies tellen pas na een Imager-release.
 - Download-bestandsnamen: neem ze over uit de laatste release, niet uit je
   hoofd. HopOS v3 heet `hopos-<bord>-headless.img.gz` en
   `hopos-<bord>-headfull.img.gz`, met de borden `rpi5`, `rpi4`, `radxa`,
-  `o6n`, `altra`, `licheerv` en `apple`.
+  `o6n`, `altra`, `licheerv`, `apple` (de M4) en `apple-m6`.
 - Verander je `style.css` of `viewer.js`, verhoog dan het `?v=` in **alle**
   pagina's (ook `*/docs/index.html`), anders houden browsers de oude.
 

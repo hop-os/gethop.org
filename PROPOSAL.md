@@ -1,3 +1,17 @@
+# Update — 30 November 2026: HopOS v3.3.0, the Mac mini M6
+
+The site now describes HopOS `v3.3.0` (`main` of `hop-os/HopOS`, the newest release), which adds the Mac mini M6 (t8152).
+
+Changes and their sources:
+
+- Where it runs: "Mac mini M6 — arm64 · NVMe" next to the M4, and the iBoot sentence names both minis (`docs/boards-apple.md`, the M6 section: NVMe, LAN, PMU boot flags, SMC, clock ladder and fan, on hardware since 29-11).
+- Interrupts: the Mac mini's NIC and storage have their lines on the M4 and the M6 (`docs/boards-apple.md`: ANS on AIC 262/1349, the RTL8125 on INTx 1591).
+- Downloads: a Mac mini M6 row, `hopos-apple-m6-headless.img.gz` (in the v3.3.0 release, `tools/release.sh`), the same USB-stick form as the M4.
+- UPDATING.md: the board list and `boards-apple.md` include the M6.
+- Not changed: the HopOS Imager does not list the M6 yet (`hop-imager/main.go` knows `apple` only); that needs an Imager release first.
+
+Validation: `python3 tools/check.py` green (6 pages, 31 external links, 5 docs routes; the M6 download resolves); `/hopos/` in headless Chrome at 390px and 1440px with `scrollWidth` equal to `clientWidth`; `node --check viewer.js` and `git diff --check` clean.
+
 # Update — 8 November 2026: HopOS and HOP v3.2.0-rc9, releases, links
 
 The site now describes HopOS and HOP at `v3.2.0-rc9` (`main` of `hop-os/HopOS` and `hop-os/hop`); the newest full releases are HopOS v3.0.20 and HOP v3.0.18, and the download links follow `releases/latest`. From now on the update procedure is [UPDATING.md](UPDATING.md) and the link check is `python3 tools/check.py`.

@@ -8,7 +8,7 @@ Changes and their sources:
 - Interrupts: the Mac mini's NIC and storage have their lines on the M4 and the M6 (`docs/boards-apple.md`: ANS on AIC 262/1349, the RTL8125 on INTx 1591).
 - Downloads: a Mac mini M6 row, `hopos-apple-m6-headless.img.gz` (in the v3.3.0 release, `tools/release.sh`), the same USB-stick form as the M4.
 - UPDATING.md: the board list and `boards-apple.md` include the M6.
-- Not changed: the HopOS Imager does not list the M6 yet (`hop-imager/main.go` knows `apple` only); that needs an Imager release first.
+- The HopOS Imager lists the M6 since hop-imager v1.6.0 (`apple-m6` → *Mac mini M6*, `main.go`); the site's Imager links follow `releases/latest`.
 
 Validation: `python3 tools/check.py` green (6 pages, 31 external links, 5 docs routes; the M6 download resolves); `/hopos/` in headless Chrome at 390px and 1440px with `scrollWidth` equal to `clientWidth`; `node --check viewer.js` and `git diff --check` clean.
 
